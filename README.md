@@ -29,13 +29,13 @@ The project consists of **three deployed components**:
 │                    GetAround Project                        │
 ├─────────────────────────────────────────────────────────────┤
 │                                                             │
-│  📊 Streamlit Dashboard      🔬 MLflow Server      🚀 API   │
-│  ├─ Data Analysis            ├─ Run Registry    ├─ FastAPI│
-│  ├─ Interactive Viz          ├─ AWS S3 Storage    ├─ /predict│
-│  └─ Recommendations          └─ PostgreSQL DB     └─ /docs  │
+│  Streamlit Dashboard     MLflow Server       API            │
+│  ├─ Data Analysis        ├─ Run Registry     ├─ FastAPI     │
+│  ├─ Interactive Viz      ├─ AWS S3 Storage      ├─ /predict │
+│  └─ Recommendations      └─ PostgreSQL DB       └─ /docs    │
 │                                                             │
-│       HuggingFace Space          HuggingFace + AWS + Neon   │
-│                                  HuggingFace Space          │
+│   HuggingFace Space         HuggingFace + AWS + Neon        │
+│                                HuggingFace Space            │
 └─────────────────────────────────────────────────────────────┘
 ```
 
