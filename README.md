@@ -362,7 +362,7 @@ Before deploying the API, you need to train a model and register it on MLflow.
    ```
    And this line (41):
    ```python
-   MLFLOW_TRACKING_URI = "https://YOUR8USERNAME-YOUR_SPACE_NAME.hf.space"
+   MLFLOW_TRACKING_URI = "https://YOUR_USERNAME-YOUR_SPACE_NAME.hf.space"
    ```
 
 2. **Set up environment variables locally:**
@@ -417,7 +417,7 @@ Before deploying the API, you need to train a model and register it on MLflow.
    Open `prediction/api_getaround/app.py` and update these lines:
    ```python
    MLFLOW_TRACKING_URI = "https://YOUR_USERNAME-YOUR_MLFLOW_SPACE.hf.space"
-   RUN_ID = "YOUR_RUN_ID_FROM_MLFLOW"  # Replace with your actual Run ID
+   RUN_ID = "YOUR_RUN_ID_FROM_MLFLOW"
    ```
 
 2. **Create a new Space on HuggingFace:**
@@ -553,10 +553,12 @@ For Mobile (ratio 0.304):
 
 ## 📞 Contact & Links
 
+📊 **Dashboard:** [https://julienrouillard-getaround-analysis.hf.space/](https://julienrouillard-getaround-analysis.hf.space/) 
+
+🔬 **MLflow:** [https://julienrouillard-getaround-prediction.hf.space/](https://julienrouillard-getaround-prediction.hf.space/) 
+
+🚀 **API:** [https://julienrouillard-getaround-api.hf.space/docs](https://julienrouillard-getaround-api.hf.space/docs)   
+
 **Author:** Julien Rouillard
 
 **Email:** julien.rouillard@yahoo.fr
-
-- 📊 **Dashboard:** [https://julienrouillard-getaround-analysis.hf.space/](https://julienrouillard-getaround-analysis.hf.space/)
-- 🔬 **MLflow:** [https://julienrouillard-getaround-prediction.hf.space/](https://julienrouillard-getaround-prediction.hf.space/)
-- 🚀 **API:** [https://julienrouillard-getaround-api.hf.space/docs](https://julienrouillard-getaround-api.hf.space/docs)
