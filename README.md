@@ -112,7 +112,7 @@ A Random Forest model trained on 4,843 cars with 13 features (brand, mileage, en
 **Julien Rouillard**  
 Paris, France  
 📧 julien.rouillard@yahoo.fr  
-🔗 [GitHub](https://github.com/JulienRouillard) | [LinkedIn](https://www.linkedin.com/in/julien-rouillard)
+🔗 [GitHub](https://github.com/JulienRouillard) | [LinkedIn](https://www.linkedin.com/in/julien-rouillard-a738a33a9/)
 
 ---
 
